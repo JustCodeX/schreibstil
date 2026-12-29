@@ -1,0 +1,43 @@
+{
+ "en": {
+  "INTRO: in this paper/work, we": "in this (paper|work),? we",
+  "INTRO: this paper/study/work + verb (3rd person)": "\\bthis (paper|study|work) (presents|introduces|proposes|investigates|evaluates|examines|addresses|explores|analy[sz]es)",
+  "INTRO: to the best of our knowledge": "to the best of our knowledge",
+  "INTRO: contributions are / we make": "(our (main )?contributions (are|include|can)|we make the following|contributions? (of this|are as follows)|in summary, (we|our))",
+  "INTRO: little attention / overlooked / understudied": "(little attention|largely overlooked|under-?(explored|studied)|remains? (unclear|unexplored|an open question|open))",
+  "INTRO: to address this / to this end": "(to address (this|these)|to this end|to fill this gap|to bridge this gap)",
+  "INTRO: research questions (RQ)": "\\b(rq ?[1-3]|research questions?)\\b",
+  "DEF: we define / we refer to / we use the term": "(we define|we refer to|we use the term|is defined as|we call)",
+  "DEF: following X (et al.), we": "following [a-z]+ (et al\\.|and [a-z]+)",
+  "RES: we find/found that": "we (find|found) that",
+  "RES: we observe/observed that": "we (observe|observed) that",
+  "RES: results show/indicate/suggest": "(results|findings) (show|indicate|suggest|demonstrate|reveal)",
+  "RES: this suggests/indicates that": "(this|which) (suggests|indicates) that",
+  "RES: (possible) explanation / we hypothesize / we suspect": "(possible explanation|one explanation|we hypothesi[sz]e|we suspect|we speculate|we conjecture)",
+  "RES: consistent with / in line with prior": "(consistent with|in line with|corroborat)",
+  "RES: correlat* with human": "correlat\\w* (well |strongly |poorly |weakly )?with human",
+  "STAT: statistically significant / p <": "(statistically significant|p ?[<=] ?0?\\.0)",
+  "STAT: confidence interval / bootstrap": "(confidence interval|bootstrap)",
+  "STAT: krippendorff / cohen kappa / fleiss": "(krippendorff|cohen'?s? ?(kappa|κ)|fleiss)",
+  "STAT: spearman / kendall / pearson": "(spearman|kendall|pearson)",
+  "LIM: we leave ... (for|to) future work": "(leave|left) [a-z ,-]{0,60}(for|to) future (work|research)",
+  "LIM: future work / future research": "future (work|research)",
+  "LIM: limited to english / english-only / other languages": "(only (on )?english|english[- ]only|other languages|languages other than english|non-english)",
+  "LIM: generali[sz]e": "generali[sz](e|ability)",
+  "LIM: with caution / caveat": "(with caution|caveat)",
+  "META: note that": "\\bnote that\\b",
+  "META: in other words": "in other words",
+  "META: on the other hand": "on the other hand",
+  "META: e.g. / i.e.": "\\b(e\\.g\\.|i\\.e\\.)",
+  "BRIT: whilst / -ise": "\\bwhilst\\b",
+  "ex: for example / for instance": "(for example|for instance)"
+ },
+ "de": {
+  "wir": "\\bwir\\b",
+  "diese Arbeit + Verb": "diese arbeit (untersucht|beschreibt|zeigt|stellt|vergleicht)",
+  "zeigt sich / es zeigt sich": "zeigt sich",
+  "mögliche Erklärung / vermutlich": "(mögliche erklärung|vermutlich)",
+  "zum Beispiel / etwa": "(zum beispiel|z\\. ?b\\.|\\betwa\\b)",
+  "Ausblick auf weitere Arbeiten": "(zukünftige|weitere) (arbeit|forschung)"
+ }
+}

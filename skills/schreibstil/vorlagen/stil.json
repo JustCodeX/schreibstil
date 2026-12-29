@@ -1,0 +1,22 @@
+{
+  "regeln": {
+    "max_woerter_je_satz": 35,
+    "stakkato_saetze": 4,
+    "stakkato_woerter": 9,
+    "gedankenstriche_erlaubt": false
+  },
+  "woerter": {
+    "de": {
+      "glanz": ["bahnbrechend*", "essenziell*", "nahtlos*", "tiefgreifend*", "wegweisend*", "von entscheidender Bedeutung", "beeindruckend*"],
+      "floskeln": ["es ist wichtig zu erwähnen", "zusammenfassend lässt sich", "in der heutigen Zeit", "eine zentrale Rolle", "nicht zuletzt"],
+      "fuellwoerter": ["irgendwie", "gewissermaßen", "selbstverständlich", "natürlich", "quasi", "eigentlich"],
+      "ketten": ["Zudem", "Darüber hinaus", "Des Weiteren", "Außerdem", "Ferner"]
+    },
+    "en": {
+      "glanz": ["delve*", "pivotal", "seamless*", "groundbreaking", "paramount", "intricate", "showcas*", "underscor*", "leverag*"],
+      "floskeln": ["it is important to note", "it is worth noting", "plays a crucial role", "in today's world"],
+      "fuellwoerter": ["obviously", "of course", "basically", "actually"],
+      "ketten": ["Furthermore", "Moreover", "Additionally", "In addition"]
+    }
+  }
+}
