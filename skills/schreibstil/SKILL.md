@@ -1,51 +1,51 @@
 ---
 name: schreibstil
-description: Den eigenen Schreibstil festhalten und Texte dagegen prüfen, ohne sie umzuschreiben. Verwenden bei /schreibstil, "richte meinen Schreibstil ein", "prüf das Kapitel auf Stil", "klingt das nach mir", "klingt das nach KI" oder wenn jemand eine Textstelle aus Bericht, Arbeit oder Paper gegenlesen lassen will.
+description: Capture the user's own writing style and check texts against it without rewriting them. Works for German and English texts. Use for /schreibstil, "set up my writing style", "check this chapter for style", "does this sound like me", "does this sound like AI", or when someone wants a passage from a report, thesis or paper proofread for tone.
 ---
 
 # schreibstil
 
-Ziel ist der eigene Ton der Person, nicht Glätte. **Du markierst und begründest, umformulieren tut
-sie selbst.** Schreib keinen Satz neu, außer sie bittet für eine bestimmte Stelle darum.
+The goal is the user's own tone, not polish. **You mark and explain, they do the rewriting.**
+Do not rewrite any sentence unless they ask for it at a specific place. Answer in their language.
 
-`SKILL` steht für den Ordner dieser Datei. Die Befehle laufen im Ordner des Textprojekts.
+`SKILL` stands for the folder of this file. The commands run in the folder of the text project.
 
-## Einrichten (einmal je Projekt)
+## Set up (once per project)
 
-1. `python3 SKILL/scripts/stil.py einrichten` legt `stil.json` und `STIL.md` an, ohne etwas zu
-   überschreiben.
-2. Frag nach eigenen Texten, möglichst ohne KI-Hilfe geschrieben, je Sprache zusammen am besten ein
-   paar Tausend Wörter. Dann `python3 SKILL/scripts/stil.py profil eigen PFADE`. Lies auch selbst hinein: Was
-   macht den Ton aus, was Zahlen nicht zeigen (Übergänge, Bilder, Satzbau)?
-3. Frag nach Vorbildern, etwa Papern aus dem Feld: `python3 SKILL/scripts/stil.py profil vorbild PFADE`.
-4. Stell kurze Fragen, eine nach der anderen: Wofür gilt der Stil? Gibt es Vorgaben oder
-   Rückmeldungen der Betreuung? Welche Wörter und Zeichen stören? Welche Fachbegriffe bleiben englisch?
-5. Füll `STIL.md` aus, jede Regel mit Herkunft. Eigene Ideen bekommen [?], bis die Person zustimmt.
-   Messwerte immer mit der Zahl der Texte; aus zwei Texten folgt keine Regel.
-6. Pass Grenzwerte und Wortlisten in `stil.json` an `STIL.md` an. Wo beide sich widersprechen, gilt
-   `STIL.md`. Biete `stil.py hook` an (Hinweise vor jedem Commit, blockiert nicht).
+1. `python3 SKILL/scripts/style.py setup` creates `style.json` and `STYLE.md` without overwriting
+   anything.
+2. Ask for their own texts, written without AI help if possible, ideally a few thousand words in total
+   per language. Then `python3 SKILL/scripts/style.py profile own PATHS`. Read some of it yourself: what
+   makes the tone that numbers do not show (transitions, images, sentence structure)?
+3. Ask for role models, such as papers from the field: `python3 SKILL/scripts/style.py profile model PATHS`.
+4. Ask short questions, one at a time: What does the style apply to? Are there requirements or feedback
+   from a supervisor? Which words and characters annoy them? Which technical terms stay in English?
+5. Fill in `STYLE.md`, every rule with its origin. Your own ideas get [?] until the user agrees.
+   Always give measured values with the number of texts; two texts do not make a rule.
+6. Adjust limits and word lists in `style.json` to `STYLE.md`. Where the two contradict each other,
+   `STYLE.md` wins. Offer `style.py hook` (hints before every commit, does not block).
 
-## Prüfen
+## Check
 
-1. Lies `STIL.md`. Fehlt sie, biete das Einrichten an und prüfe sonst mit den Vorgaben.
-2. `python3 SKILL/scripts/stil.py pruefen DATEI` liefert die mechanischen Hinweise. Bewerte sie: Ein
-   langer Satz, der trägt, ist kein Fehler. Nenn nur, was wirklich stört.
-3. Lies den Text dann selbst auf das, was kein Skript findet:
-   - Mehrere Absätze sind gleich gebaut, oder jeder endet mit einer Zusammenfassung.
-   - Ein Absatz schließt nicht an den vorigen an.
-   - Ein Unterschied wird genannt, aber nicht begründet.
-   - Die Abstraktion kommt vor dem konkreten Fall, beim Lesen entsteht kein Bild.
-   - Ein Fachbegriff ist übersetzt, obwohl das Feld ihn englisch benutzt, oder der Satzbau ist aus einer
-     anderen Sprache übernommen.
-   - Ein Absatz würde niemandem fehlen.
-   - Eine Vermutung klingt wie eine Tatsache.
-4. Antworte mit einer nummerierten Liste (A1, A2 …): Fundstelle, kurzes Zitat, Grund. Das Wichtigste
-   zuerst, höchstens etwa zehn Punkte je Abschnitt. Sag auch, was gut klingt und bleiben soll.
-5. Inhalt, Zahlen, Zitate und LaTeX-Befehle bleiben unangetastet. Fällt dir dort ein Fehler auf, nenn ihn getrennt.
+1. Read `STYLE.md`. If it is missing, offer the setup, otherwise check with the defaults.
+2. `python3 SKILL/scripts/style.py check FILE` gives the mechanical hints. Judge them: a long
+   sentence that carries its weight is not a mistake. Only name what really disturbs.
+3. Then read the text yourself for what no script finds:
+   - Several paragraphs are built the same way, or each one ends with a summary.
+   - A paragraph does not connect to the previous one.
+   - A difference is stated but not explained.
+   - The abstraction comes before the concrete case, and no picture forms while reading.
+   - A technical term is translated although the field uses it in English, or the sentence structure is
+     taken from another language.
+   - Nobody would miss a paragraph.
+   - A guess sounds like a fact.
+4. Answer with a numbered list (A1, A2 …): location, short quote, reason. The most important
+   first, at most about ten points per section. Also say what sounds good and should stay.
+5. Content, numbers, citations and LaTeX commands stay untouched. If you notice a mistake there, name it separately.
 
-Bittet die Person um eine Formulierung, gib „alt → neu“ mit so wenig Änderung wie möglich. In die
-Datei schreibst du erst nach ihrem Ja, Punkt für Punkt.
+If the user asks for a wording, give "old → new" with as little change as possible. Write into the
+file only after their yes, point by point.
 
-Soll eine Stelle bleiben, wie sie ist, schaltet ein Kommentar sie stumm (`stil.py --help`).
+If a passage should stay as it is, a comment mutes it (`style.py --help`).
 
-Behaupte nie, ein Text sei von einer KI geschrieben. Auffälligkeiten sind Hinweise, kein Nachweis.
+Never claim that a text was written by an AI. Conspicuous passages are hints, not proof.

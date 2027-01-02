@@ -1,0 +1,22 @@
+{
+  "rules": {
+    "max_words_per_sentence": 35,
+    "staccato_sentences": 4,
+    "staccato_words": 9,
+    "dashes_allowed": false
+  },
+  "words": {
+    "de": {
+      "showy": ["bahnbrechend*", "essenziell*", "nahtlos*", "tiefgreifend*", "wegweisend*", "von entscheidender Bedeutung", "beeindruckend*"],
+      "cliches": ["es ist wichtig zu erwähnen", "zusammenfassend lässt sich", "in der heutigen Zeit", "eine zentrale Rolle", "nicht zuletzt"],
+      "fillers": ["irgendwie", "gewissermaßen", "selbstverständlich", "natürlich", "quasi", "eigentlich"],
+      "chains": ["Zudem", "Darüber hinaus", "Des Weiteren", "Außerdem", "Ferner"]
+    },
+    "en": {
+      "showy": ["delve*", "pivotal", "seamless*", "groundbreaking", "paramount", "intricate", "showcas*", "underscor*", "leverag*"],
+      "cliches": ["it is important to note", "it is worth noting", "plays a crucial role", "in today's world"],
+      "fillers": ["obviously", "of course", "basically", "actually"],
+      "chains": ["Furthermore", "Moreover", "Additionally", "In addition"]
+    }
+  }
+}

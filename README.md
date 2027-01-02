@@ -1,12 +1,12 @@
 # schreibstil
 
-Hält deinen eigenen Schreibstil fest und prüft Texte dagegen. Es markiert und begründet, schreibt
-aber nichts um: Der Text soll nach dir klingen, nicht nach einer KI.
+Captures your own writing style and checks texts against it. It marks and explains, but rewrites nothing:
+the text should sound like you, not like an AI. ("Schreibstil" is German for writing style.)
 
-Besteht aus einem Skill für [Claude Code](https://claude.com/claude-code) und einem Skript, das auch
-allein läuft (Python ab 3.9, für PDFs zusätzlich `pdftotext`: `brew install poppler`).
+Consists of a skill for [Claude Code](https://claude.com/claude-code) and a script that also runs on
+its own (Python 3.9 or newer, for PDFs also `pdftotext`: `brew install poppler`).
 
-## Einrichten
+## Setup
 
 ```sh
 git clone https://github.com/JustCodeX/schreibstil.git
@@ -14,33 +14,33 @@ mkdir -p ~/.claude/skills
 ln -s "$PWD/schreibstil/skills/schreibstil" ~/.claude/skills/schreibstil
 ```
 
-Dann im Textprojekt `/schreibstil einrichten` aufrufen. Claude misst eigene Texte und Vorbilder,
-stellt ein paar Fragen und schreibt daraus deine `STIL.md`. Jede Regel zeigt, woher sie kommt.
+Then run `/schreibstil setup` in your text project. Claude measures your own texts and role models, asks a
+few questions and writes your `STYLE.md` from them. Every rule shows where it comes from.
 
-## Benutzen
+## Usage
 
-`/schreibstil kapitel/ergebnisse.tex` liefert eine nummerierte Liste mit Fundstelle und Grund.
+`/schreibstil chapters/results.tex` gives you a numbered list with location and reason.
 
-Ohne Claude, nur die schnellen Prüfungen (LaTeX, Markdown, Text; Deutsch und Englisch):
+Without Claude, only the quick checks (LaTeX, Markdown, plain text; English and German):
 
 ```sh
-python3 skills/schreibstil/scripts/stil.py pruefen beispiel/text.tex
+python3 skills/schreibstil/scripts/style.py check example/text.tex
 ```
 
-`stil.py hook` zeigt die Hinweise vor jedem Git-Commit. `% stil: aus` und `% stil: an` schalten
-Stellen stumm. Alles Weitere steht in `stil.py --help`.
+`style.py hook` shows the hints before every Git commit. `% style: off` and `% style: on` mute
+passages. Everything else is in `style.py --help`.
 
-## Gut zu wissen
+## Good to know
 
-- Das Skript arbeitet lokal. Mit dem Skill liest Claude deinen Text, er geht also an Anthropic.
-- Die Hinweise sind kein KI-Detektor.
+- The script works locally. With the skill, Claude reads your text, so it goes to Anthropic.
+- The hints are not an AI detector.
 
-## Dank
+## Thanks
 
-Die Idee, schnelle Prüfungen mit einem Sprachmodell zu verbinden und Treffer im LaTeX-Quelltext
-stummzuschalten, stammt aus [CLaRA](https://github.com/ChipCracker/CLaRA) von Christopher Witzel. Code
-wurde nicht übernommen. Wer Grammatikprüfung und automatische Korrekturen sucht, ist dort richtig.
+The idea of combining quick checks with a language model and muting hits in the LaTeX source comes from
+[CLaRA](https://github.com/ChipCracker/CLaRA) by Christopher Witzel. No code was copied. If you are looking
+for grammar checking and automatic corrections, that is the right place.
 
-## Lizenz
+## License
 
 [MIT](LICENSE)

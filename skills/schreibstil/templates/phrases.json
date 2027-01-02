@@ -33,11 +33,11 @@
   "ex: for example / for instance": "(for example|for instance)"
  },
  "de": {
-  "wir": "\\bwir\\b",
-  "diese Arbeit + Verb": "diese arbeit (untersucht|beschreibt|zeigt|stellt|vergleicht)",
-  "zeigt sich / es zeigt sich": "zeigt sich",
-  "mögliche Erklärung / vermutlich": "(mögliche erklärung|vermutlich)",
-  "zum Beispiel / etwa": "(zum beispiel|z\\. ?b\\.|\\betwa\\b)",
-  "Ausblick auf weitere Arbeiten": "(zukünftige|weitere) (arbeit|forschung)"
+  "we (wir)": "\\bwir\\b",
+  "this work + verb (diese Arbeit untersucht)": "diese arbeit (untersucht|beschreibt|zeigt|stellt|vergleicht)",
+  "it turns out (es zeigt sich)": "zeigt sich",
+  "possible explanation / presumably (vermutlich)": "(mögliche erklärung|vermutlich)",
+  "for example (zum Beispiel / etwa)": "(zum beispiel|z\\. ?b\\.|\\betwa\\b)",
+  "future work (weitere Forschung)": "(zukünftige|weitere) (arbeit|forschung)"
  }
 }
